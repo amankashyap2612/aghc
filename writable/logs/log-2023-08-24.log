@@ -1,0 +1,380 @@
+CRITICAL - 2023-08-24 00:01:46 --> Undefined variable $q_status
+in APPPATH/Controllers/CrmClient.php on line 112.
+ 1 APPPATH/Controllers/CrmClient.php(112): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:03:48 --> Undefined variable $q_status
+in APPPATH/Controllers/CrmClient.php on line 113.
+ 1 APPPATH/Controllers/CrmClient.php(113): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:05:14 --> Undefined variable $q_status
+in APPPATH/Controllers/CrmClient.php on line 116.
+ 1 APPPATH/Controllers/CrmClient.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:06:51 --> Undefined variable $q_status
+in APPPATH/Controllers/CrmClient.php on line 112.
+ 1 APPPATH/Controllers/CrmClient.php(112): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:10:47 --> Undefined variable $q_status
+in APPPATH/Controllers/CrmClient.php on line 119.
+ 1 APPPATH/Controllers/CrmClient.php(119): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:23:11 --> syntax error, unexpected token "public"
+in APPPATH/Controllers/CrmClient.php on line 182.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:23:19 --> syntax error, unexpected token "public"
+in APPPATH/Controllers/CrmClient.php on line 182.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:23:28 --> syntax error, unexpected token "public"
+in APPPATH/Controllers/CrmClient.php on line 182.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 00:24:01 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify()
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\Filters\Filters->run()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 01:06:37 --> Undefined variable $logo
+in APPPATH/Views/front/default/navbar.php on line 9.
+ 1 APPPATH/Views/front/default/navbar.php(9): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/product.php(25): include('APPPATH/Views/front/default/navbar.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/product.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Pages.php(86): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 01:07:05 --> Undefined variable $logo
+in APPPATH/Views/front/default/navbar.php on line 9.
+ 1 APPPATH/Views/front/default/navbar.php(9): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/product.php(25): include('APPPATH/Views/front/default/navbar.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/product.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Pages.php(86): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 01:07:11 --> Undefined variable $logo
+in APPPATH/Views/front/default/navbar.php on line 9.
+ 1 APPPATH/Views/front/default/navbar.php(9): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/product.php(25): include('APPPATH/Views/front/default/navbar.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/product.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Pages.php(86): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-24 05:36:54 --> mysqli_sql_exception: Unknown column 'type_id' in 'field list' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1916): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(16): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(232): App\Models\CurdModel->insert()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-08-24 05:37:00 --> mysqli_sql_exception: Unknown column 'type_id' in 'field list' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1916): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(16): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(232): App\Models\CurdModel->insert()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-08-24 05:42:40 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ORDER BY `id` DESC LIMIT 1' at line 1 in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(100): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-08-24 05:42:40 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 104.
+ 1 APPPATH/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-24 05:42:56 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ORDER BY `id` DESC LIMIT 1' at line 1 in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(100): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-08-24 05:42:56 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 104.
+ 1 APPPATH/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:44:32 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 156.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:48:03 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 158.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:48:14 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 158.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:55:51 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 153.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:56:02 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 153.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:56:41 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 153.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:57:03 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 153.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:57:10 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 153.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 05:57:14 --> syntax error, unexpected token "else", expecting "function" or "const"
+in APPPATH/Controllers/CrmClient.php on line 153.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 06:49:15 --> print_r() expects at least 1 argument, 0 given
+in APPPATH/Controllers/CrmClient.php on line 201.
+ 1 APPPATH/Controllers/CrmClient.php(201): print_r()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 06:52:40 --> print_r() expects at least 1 argument, 0 given
+in APPPATH/Controllers/CrmClient.php on line 202.
+ 1 APPPATH/Controllers/CrmClient.php(202): print_r()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 10:09:50 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 10:09:57 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 10:10:22 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-24 23:01:02 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ORDER BY `id` DESC LIMIT 1' at line 1 in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(100): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-08-24 23:01:02 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 104.
+ 1 APPPATH/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-24 23:01:49 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ORDER BY `id` DESC LIMIT 1' at line 1 in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(100): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-08-24 23:01:49 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 104.
+ 1 APPPATH/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-24 23:26:05 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ORDER BY `id` DESC LIMIT 1' at line 1 in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(100): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-08-24 23:26:05 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 104.
+ 1 APPPATH/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-24 23:28:32 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ORDER BY `id` DESC LIMIT 1' at line 1 in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(100): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-08-24 23:28:32 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 104.
+ 1 APPPATH/Controllers/CrmClient.php(110): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 23:40:27 --> syntax error, unexpected double-quoted string "error show"
+in APPPATH/Controllers/CrmClient.php on line 105.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-24 23:41:00 --> syntax error, unexpected double-quoted string "error show"
+in APPPATH/Controllers/CrmClient.php on line 105.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH/CodeIgniter.php(877): class_exists()
+ 5 SYSTEMPATH/CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

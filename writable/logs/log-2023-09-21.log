@@ -1,0 +1,7 @@
+CRITICAL - 2023-09-21 03:38:03 --> Array to string conversion
+in APPPATH/Controllers/Crm.php on line 17.
+ 1 APPPATH/Controllers/Crm.php(17): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

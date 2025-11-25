@@ -1,0 +1,69 @@
+CRITICAL - 2023-06-21 01:29:13 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-21 01:36:22 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-21 01:36:23 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-21 01:36:23 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-21 01:36:24 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-21 02:41:01 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-21 02:49:20 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-21 05:02:05 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-21 05:02:05 --> 
+CRITICAL - 2023-06-21 05:14:54 --> Undefined variable $consultant
+in APPPATH/Controllers/Form.php on line 191.
+ 1 APPPATH/Controllers/Form.php(191): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Form->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-21 05:17:05 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-21 05:17:05 --> 
+ERROR - 2023-06-21 05:47:22 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-21 05:47:22 --> 
+CRITICAL - 2023-06-21 16:22:21 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-21 16:44:51 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,106 @@
+CRITICAL - 2023-12-09 01:47:34 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 06:48:49 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 10:01:15 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 12:37:23 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 13:13:42 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Event_Pages.php on line 16.
+ 1 APPPATH/Controllers/Event_Pages.php(16): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Event_pages->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 15:54:15 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 17:30:43 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 18:47:16 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 21:38:11 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-09 22:03:40 --> count(): Argument #1 ($value) must be of type Countable|array, null given
+in APPPATH/Views/front/default/footer.php on line 80.
+ 1 APPPATH/Views/front/hospital_list.php(44): include()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Hospitals.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

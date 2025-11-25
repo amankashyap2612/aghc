@@ -1,0 +1,176 @@
+CRITICAL - 2023-02-24 00:00:14 --> syntax error, unexpected variable "$settings", expecting "function" or "const"
+in APPPATH\Controllers\Home.php on line 17.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Home.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Home', true)
+ 5 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-02-24 00:00:55 --> Unmatched '}'
+in APPPATH\Controllers\Home.php on line 29.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Home.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Home', true)
+ 5 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-02-24 00:01:13 --> Invalid file: home.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('home.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('home', [], true)
+ 3 APPPATH\Controllers\Home.php(26): view('home', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-02-24 04:22:07 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'cftedu' in C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php:171
+Stack trace:
+#0 C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php(171): mysqli->real_connect('localhost', 'root', '', 'cftedu', 3306, '', 0)
+#1 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\AGHC\system\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\AGHC\app\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\AGHC\app\Controllers\Home.php(16): App\Models\CurdModel->get_all('*', 'web_settings', Array, 'id', 'ASC')
+#6 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(927): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\AGHC\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'cftedu' in C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php:215
+Stack trace:
+#0 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\AGHC\system\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\AGHC\app\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\AGHC\app\Controllers\Home.php(16): App\Models\CurdModel->get_all('*', 'web_settings', Array, 'id', 'ASC')
+#5 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(927): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\AGHC\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-24 04:22:07 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'cftedu'
+in SYSTEMPATH\Database\BaseConnection.php on line 418.
+ 1 SYSTEMPATH\Database\BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `web_settings`
+WHERE `status` = :status:
+ORDER BY `id` ASC', [...], false)
+ 3 APPPATH\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(16): App\Models\CurdModel->get_all('*', 'web_settings', [...], 'id', 'ASC')
+ 5 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-02-24 04:55:56 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'cftedu' in C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php:171
+Stack trace:
+#0 C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php(171): mysqli->real_connect('localhost', 'root', '', 'cftedu', 3306, '', 0)
+#1 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\AGHC\system\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\AGHC\app\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\AGHC\app\Controllers\Home.php(16): App\Models\CurdModel->get_all('*', 'web_settings', Array, 'id', 'ASC')
+#6 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(927): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\AGHC\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'cftedu' in C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php:215
+Stack trace:
+#0 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\AGHC\system\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\AGHC\app\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\AGHC\app\Controllers\Home.php(16): App\Models\CurdModel->get_all('*', 'web_settings', Array, 'id', 'ASC')
+#5 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(927): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\AGHC\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-02-24 04:55:56 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'cftedu'
+in SYSTEMPATH\Database\BaseConnection.php on line 418.
+ 1 SYSTEMPATH\Database\BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `web_settings`
+WHERE `status` = :status:
+ORDER BY `id` ASC', [...], false)
+ 3 APPPATH\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(16): App\Models\CurdModel->get_all('*', 'web_settings', [...], 'id', 'ASC')
+ 5 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-02-24 06:09:35 --> mysqli_sql_exception: Table 'aghc.frm_join_us' doesn't exist in C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\AGHC\system\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\AGHC\app\Models\CurdModel.php(95): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\AGHC\app\Controllers\Admin.php(18): App\Models\CurdModel->count_where('frm_join_us', Array)
+#6 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(927): App\Controllers\Admin->view(Array)
+#7 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#8 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\AGHC\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-02-24 06:09:35 --> Table 'aghc.frm_join_us' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *
+FROM `frm_join_us`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `frm_join_us`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `frm_join_us`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `frm_join_us`', [], false)
+ 5 APPPATH\Models\CurdModel.php(95): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin.php(18): App\Models\CurdModel->count_where('frm_join_us', [])
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-02-24 06:10:03 --> Undefined index: join_us
+in APPPATH\Views\admin\dashboard.php on line 96.
+ 1 APPPATH\Views\admin\dashboard.php(96): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: join_us', 'APPPATH\\Views\\admin\\dashboard.php', 96, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\dashboard.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/dashboard', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-02-24 06:20:35 --> Undefined index: dashoard
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: dashoard', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-02-24 22:41:10 --> Use of undefined constant base_rul - assumed 'base_rul' (this will throw an Error in a future version of PHP)
+in APPPATH\Views\front\nabh.php on line 1354.
+ 1 APPPATH\Views\front\nabh.php(1354): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant base_rul - assumed \'base_rul\' (this will throw an Error in a future version of PHP)', 'APPPATH\\Views\\front\\nabh.php', 1354, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\nabh.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/nabh', [], true)
+ 5 APPPATH\Controllers\Home.php(30): view('front/nabh')
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->nabh()
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-02-24 22:41:20 --> Use of undefined constant base_rul - assumed 'base_rul' (this will throw an Error in a future version of PHP)
+in APPPATH\Views\front\nabh.php on line 1354.
+ 1 APPPATH\Views\front\nabh.php(1354): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefined constant base_rul - assumed \'base_rul\' (this will throw an Error in a future version of PHP)', 'APPPATH\\Views\\front\\nabh.php', 1354, [])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\nabh.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/nabh', [], true)
+ 5 APPPATH\Controllers\Home.php(30): view('front/nabh')
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->nabh()
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

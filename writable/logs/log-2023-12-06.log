@@ -1,0 +1,106 @@
+CRITICAL - 2023-12-06 02:58:37 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 03:56:13 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:43:28 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmMail.php(9): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->crm_event()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:43:31 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmMail.php(9): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->crm_event()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:50:50 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmMail.php(9): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->crm_event()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:50:51 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmMail.php(9): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->crm_event()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:50:52 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmMail.php(9): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->crm_event()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:51:23 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:51:24 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 09:51:25 --> Undefined variable $birthday
+in APPPATH/Controllers/CrmMail.php on line 15.
+ 1 APPPATH/Controllers/CrmMail.php(15): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 10:33:29 --> Undefined variable $frmdata
+in APPPATH/Controllers/CrmClient.php on line 938.
+ 1 APPPATH/Controllers/CrmClient.php(938): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(36): App\Controllers\CrmClient->create_client()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 10:34:12 --> Undefined array key "marriage"
+in APPPATH/Controllers/CrmClient.php on line 938.
+ 1 APPPATH/Controllers/CrmClient.php(938): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(36): App\Controllers\CrmClient->create_client()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 11:01:50 --> Trying to access array offset on value of type null
+in APPPATH/Controllers/CrmMail.php on line 24.
+ 1 APPPATH/Controllers/CrmMail.php(24): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmMail.php(9): App\Controllers\CrmMail->birthday()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmMail->crm_event()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-12-06 14:29:39 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Event_Pages.php on line 16.
+ 1 APPPATH/Controllers/Event_Pages.php(16): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Event_pages->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

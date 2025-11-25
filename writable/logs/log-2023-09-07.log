@@ -1,0 +1,126 @@
+CRITICAL - 2023-09-07 00:24:01 --> Undefined variable $q_hospital
+in APPPATH/Controllers/CrmClient.php on line 210.
+ 1 APPPATH/Controllers/CrmClient.php(210): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 00:25:18 --> Undefined variable $q_hospital
+in APPPATH/Controllers/CrmClient.php on line 210.
+ 1 APPPATH/Controllers/CrmClient.php(210): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 00:26:06 --> Undefined variable $q_hospital
+in APPPATH/Controllers/CrmClient.php on line 210.
+ 1 APPPATH/Controllers/CrmClient.php(210): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 00:37:33 --> Undefined variable $country_name
+in APPPATH/Controllers/CrmClient.php on line 395.
+ 1 APPPATH/Controllers/CrmClient.php(395): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 03:43:28 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Hospitals.php on line 18.
+ 1 APPPATH/Controllers/Hospitals.php(18): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 03:43:32 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Hospitals.php on line 18.
+ 1 APPPATH/Controllers/Hospitals.php(18): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 03:43:38 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Hospitals.php on line 18.
+ 1 APPPATH/Controllers/Hospitals.php(18): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 03:43:39 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Hospitals.php on line 18.
+ 1 APPPATH/Controllers/Hospitals.php(18): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 03:43:39 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Hospitals.php on line 18.
+ 1 APPPATH/Controllers/Hospitals.php(18): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 04:22:59 --> Undefined array key "client_id"
+in APPPATH/Controllers/CrmClient.php on line 840.
+ 1 APPPATH/Controllers/CrmClient.php(840): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(41): App\Controllers\CrmClient->create_remarks()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 04:23:33 --> Undefined array key "client_id"
+in APPPATH/Controllers/CrmClient.php on line 840.
+ 1 APPPATH/Controllers/CrmClient.php(840): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(41): App\Controllers\CrmClient->create_remarks()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 04:25:20 --> Undefined array key "client_id"
+in APPPATH/Controllers/CrmClient.php on line 822.
+ 1 APPPATH/Controllers/CrmClient.php(822): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(41): App\Controllers\CrmClient->create_remarks()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 04:33:35 --> Undefined variable $session
+in APPPATH/Controllers/CrmClient.php on line 765.
+ 1 APPPATH/Controllers/CrmClient.php(765): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(33): App\Controllers\CrmClient->create_client()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 04:42:08 --> Undefined variable $session
+in APPPATH/Controllers/CrmClient.php on line 765.
+ 1 APPPATH/Controllers/CrmClient.php(765): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(33): App\Controllers\CrmClient->create_client()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 04:44:07 --> Undefined variable $session
+in APPPATH/Controllers/CrmClient.php on line 799.
+ 1 APPPATH/Controllers/CrmClient.php(799): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(33): App\Controllers\CrmClient->create_client()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 04:46:58 --> Undefined variable $session
+in APPPATH/Controllers/CrmClient.php on line 799.
+ 1 APPPATH/Controllers/CrmClient.php(799): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/CrmClient.php(33): App\Controllers\CrmClient->create_client()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 14:59:13 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

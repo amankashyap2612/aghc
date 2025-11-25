@@ -1,0 +1,406 @@
+CRITICAL - 2023-03-02 22:39:42 --> include(default/navbar.php): failed to open stream: No such file or directory
+in APPPATH\Views\front\home.php on line 87.
+ 1 APPPATH\Views\front\home.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(default/navbar.php): failed to open stream: No such file or directory', 'APPPATH\\Views\\front\\home.php', 87, [...])
+ 2 APPPATH\Views\front\home.php(87): include()
+ 3 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\home.php')
+ 4 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/home', [], true)
+ 6 APPPATH\Controllers\Home.php(26): view('front/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:58:36 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:58:39 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:58:41 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:58:43 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:58:44 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:58:58 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:59:20 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 22:59:46 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:02:04 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:02:28 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:02:28 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:02:29 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:02:29 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:02:30 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:02:30 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:04:06 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:04:09 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:04:40 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:04:42 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 64.
+ 1 APPPATH\Controllers\Pages.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 64, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:05:35 --> syntax error, unexpected '}', expecting end of file
+in APPPATH\Controllers\Pages.php on line 79.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Pages.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\pages')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\pages')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\pages')
+ 5 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\pages', true)
+ 6 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:05:49 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:06:14 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'fevicon.png')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:06:57 --> Undefined offset: 16
+in APPPATH\Views\admin\web_pages.php on line 96.
+ 1 APPPATH\Views\admin\web_pages.php(96): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 16', 'APPPATH\\Views\\admin\\web_pages.php', 96, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\web_pages.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/web_pages', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/web_pages', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:07:51 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'fevicon.png')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:08:01 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'fevicon.png')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:08:02 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'fevicon.png')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:08:09 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'fevicon.png')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:09:41 --> syntax error, unexpected 'echo' (T_ECHO)
+in APPPATH\Controllers\Pages.php on line 33.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Pages.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\pages')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\pages')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\pages')
+ 5 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\pages', true)
+ 6 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:16:48 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 329.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:19:55 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 281.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:19:56 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 281.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:19:56 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 281.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:19:56 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 281.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:21:06 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 282.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:21:07 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 282.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:21:07 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 282.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:21:12 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 282.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:23:46 --> syntax error, unexpected 'else' (T_ELSE)
+in APPPATH\Controllers\Pages.php on line 18.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Pages.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Pages')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Pages')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Pages')
+ 5 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Pages', true)
+ 6 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-02 23:32:41 --> mysqli_sql_exception: Table 'aghc.event' doesn't exist in C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\AGHC\system\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\AGHC\app\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\AGHC\app\Controllers\Pages.php(46): App\Models\CurdModel->get_all('*', 'event', Array, 'id', 'DESC')
+#6 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(927): App\Controllers\Pages->view(Array)
+#7 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+#8 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\AGHC\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-03-02 23:32:41 --> Table 'aghc.event' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *
+FROM `event`
+WHERE `status` = \'A\'
+AND `event_cat` = \'2\'
+ORDER BY `id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `event`
+WHERE `status` = \'A\'
+AND `event_cat` = \'2\'
+ORDER BY `id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `event`
+WHERE `status` = \'A\'
+AND `event_cat` = \'2\'
+ORDER BY `id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `event`
+WHERE `status` = :status:
+AND `event_cat` = :event_cat:
+ORDER BY `id` DESC', [...], false)
+ 5 APPPATH\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Pages.php(46): App\Models\CurdModel->get_all('*', 'event', [...], 'id', 'DESC')
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:33:37 --> Invalid file: contact-us.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('contact-us.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('contact-us', [], true)
+ 3 APPPATH\Controllers\Pages.php(52): view('contact-us', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:43:08 --> Invalid file: contact-us.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('contact-us.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('contact-us', [], true)
+ 3 APPPATH\Controllers\Pages.php(47): view('contact-us', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:44:22 --> Undefined offset: 16
+in APPPATH\Views\admin\web_pages.php on line 96.
+ 1 APPPATH\Views\admin\web_pages.php(96): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 16', 'APPPATH\\Views\\admin\\web_pages.php', 96, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\web_pages.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/web_pages', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/web_pages', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:44:44 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 54.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:49:35 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 65.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:50:56 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 69.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:51:15 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 70.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:51:45 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 70.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:52:26 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 69.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:53:03 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 69.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:53:48 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 69.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:53:51 --> Invalid file: front/about-us.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('front/about-us.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/about-us', [], true)
+ 3 APPPATH\Controllers\Pages.php(51): view('front/about-us', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-02 23:57:14 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 67.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

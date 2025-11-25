@@ -1,0 +1,420 @@
+CRITICAL - 2023-03-01 00:57:19 --> Undefined variable: event_cat
+in APPPATH\Views\front\home.php on line 643.
+ 1 APPPATH\Views\front\home.php(643): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: event_cat', 'APPPATH\\Views\\front\\home.php', 643, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\home.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/home', [], true)
+ 5 APPPATH\Controllers\Home.php(26): view('front/home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:22:04 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:23:01 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:24:04 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:24:06 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:24:14 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:27:59 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:28:27 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:43:21 --> Undefined index: url
+in APPPATH\Controllers\Admin.php on line 93.
+ 1 APPPATH\Controllers\Admin.php(93): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin.php', 93, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:45:14 --> Undefined index: url
+in APPPATH\Controllers\Admin.php on line 93.
+ 1 APPPATH\Controllers\Admin.php(93): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin.php', 93, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:45:30 --> Trying to get property 'session_id' of non-object
+in APPPATH\Filters\AuthCheckFilter.php on line 25.
+ 1 APPPATH\Filters\AuthCheckFilter.php(25): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to get property \'session_id\' of non-object', 'APPPATH\\Filters\\AuthCheckFilter.php', 25, [...])
+ 2 SYSTEMPATH\Filters\Filters.php(173): App\Filters\AuthCheckFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\Filters\Filters->run('web-admin/user', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:45:31 --> Trying to get property 'session_id' of non-object
+in APPPATH\Filters\AuthCheckFilter.php on line 25.
+ 1 APPPATH\Filters\AuthCheckFilter.php(25): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to get property \'session_id\' of non-object', 'APPPATH\\Filters\\AuthCheckFilter.php', 25, [...])
+ 2 SYSTEMPATH\Filters\Filters.php(173): App\Filters\AuthCheckFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\Filters\Filters->run('web-admin/dashboard', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:45:33 --> Trying to get property 'session_id' of non-object
+in APPPATH\Filters\AuthCheckFilter.php on line 25.
+ 1 APPPATH\Filters\AuthCheckFilter.php(25): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to get property \'session_id\' of non-object', 'APPPATH\\Filters\\AuthCheckFilter.php', 25, [...])
+ 2 SYSTEMPATH\Filters\Filters.php(173): App\Filters\AuthCheckFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\Filters\Filters->run('web-admin/dashboard', 'before')
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:46:08 --> Undefined index: new_password
+in APPPATH\Controllers\Admin_user.php on line 110.
+ 1 APPPATH\Controllers\Admin_user.php(110): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: new_password', 'APPPATH\\Controllers\\Admin_user.php', 110, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin_user->action_update('add_user_info')
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_user))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:47:15 --> Undefined index: url
+in APPPATH\Controllers\Admin.php on line 93.
+ 1 APPPATH\Controllers\Admin.php(93): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin.php', 93, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:48:00 --> Undefined index: action_access
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: action_access', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:48:05 --> Undefined index: url
+in APPPATH\Controllers\Admin.php on line 93.
+ 1 APPPATH\Controllers\Admin.php(93): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin.php', 93, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:53:39 --> Undefined index: url
+in APPPATH\Controllers\Admin.php on line 93.
+ 1 APPPATH\Controllers\Admin.php(93): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin.php', 93, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 05:54:12 --> Undefined index: url
+in APPPATH\Controllers\Admin.php on line 93.
+ 1 APPPATH\Controllers\Admin.php(93): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin.php', 93, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:01:06 --> Invalid file: admin/student_registration.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/student_registration.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/student_registration', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/student_registration', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:01:12 --> Undefined offset: 20
+in APPPATH\Views\admin\slider.php on line 186.
+ 1 APPPATH\Views\admin\slider.php(186): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 20', 'APPPATH\\Views\\admin\\slider.php', 186, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\slider.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/slider', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/slider', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:01:58 --> Undefined index: dasboard
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: dasboard', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:02:28 --> Undefined offset: 16
+in APPPATH\Views\admin\web_pages.php on line 96.
+ 1 APPPATH\Views\admin\web_pages.php(96): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 16', 'APPPATH\\Views\\admin\\web_pages.php', 96, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\web_pages.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/web_pages', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/web_pages', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:02:39 --> Undefined offset: 20
+in APPPATH\Views\admin\slider.php on line 186.
+ 1 APPPATH\Views\admin\slider.php(186): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 20', 'APPPATH\\Views\\admin\\slider.php', 186, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\slider.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/slider', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/slider', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:03:04 --> Invalid file: admin/services.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/services.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/services', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/services', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:03:08 --> Invalid file: admin/contact.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/contact.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/contact', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/contact', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:03:12 --> Invalid file: admin/testimonial.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/testimonial.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/testimonial', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/testimonial', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:03:17 --> Invalid file: admin/team.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/team.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/team', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/team', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:03:21 --> Invalid file: admin/join_us.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/join_us.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/join_us', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/join_us', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:27:47 --> Undefined index: url
+in APPPATH\Controllers\Admin_user.php on line 14.
+ 1 APPPATH\Controllers\Admin_user.php(14): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin_user.php', 14, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin_user->view()
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin_user))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:27:51 --> Undefined index: action_access
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: action_access', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 06:28:00 --> Undefined index: url
+in APPPATH\Controllers\Admin.php on line 93.
+ 1 APPPATH\Controllers\Admin.php(93): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: url', 'APPPATH\\Controllers\\Admin.php', 93, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 21:39:05 --> Invalid file: admin/add_webpage.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/add_webpage.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/add_webpage', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/add_webpage', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 21:52:17 --> Undefined variable: images
+in APPPATH\Views\admin\slider.php on line 132.
+ 1 APPPATH\Views\admin\slider.php(132): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\slider.php', 132, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\slider.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/slider', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/slider', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 21:52:32 --> Undefined variable: images
+in APPPATH\Views\admin\slider.php on line 222.
+ 1 APPPATH\Views\admin\slider.php(222): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\slider.php', 222, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\slider.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/slider', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/slider', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 21:52:45 --> Undefined variable: images
+in APPPATH\Views\admin\slider.php on line 222.
+ 1 APPPATH\Views\admin\slider.php(222): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\slider.php', 222, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\slider.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/slider', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/slider', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 21:52:48 --> Undefined variable: images
+in APPPATH\Views\admin\slider.php on line 222.
+ 1 APPPATH\Views\admin\slider.php(222): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\slider.php', 222, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\slider.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/slider', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/slider', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 21:53:10 --> Undefined variable: images
+in APPPATH\Views\admin\slider.php on line 132.
+ 1 APPPATH\Views\admin\slider.php(132): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\slider.php', 132, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\slider.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/slider', [], true)
+ 5 APPPATH\Controllers\Admin.php(104): view('admin/slider', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 21:53:44 --> Invalid file: admin/join_us.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/join_us.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/join_us', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('admin/join_us', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:00:48 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:01:01 --> Undefined index: logout
+in APPPATH\Controllers\Admin.php on line 13.
+ 1 APPPATH\Controllers\Admin.php(13): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index: logout', 'APPPATH\\Controllers\\Admin.php', 13, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:08:04 --> Invalid file: web-admin/dashboard.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('web-admin/dashboard.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('web-admin/dashboard', [], true)
+ 3 APPPATH\Controllers\Admin.php(104): view('web-admin/dashboard', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:11:39 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 60.
+ 1 APPPATH\Controllers\Pages.php(60): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 60, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'lib', 'bootstrap.min.css.map')
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:11:40 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 60.
+ 1 APPPATH\Controllers\Pages.php(60): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 60, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'lib', 'bootstrap.min.css.map')
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:11:41 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 60.
+ 1 APPPATH\Controllers\Pages.php(60): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 60, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'fevicon.png')
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:11:43 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 60.
+ 1 APPPATH\Controllers\Pages.php(60): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 60, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'lib', 'bootstrap.min.css.map')
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 22:11:43 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Pages.php on line 60.
+ 1 APPPATH\Controllers\Pages.php(60): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Trying to access array offset on value of type null', 'APPPATH\\Controllers\\Pages.php', 60, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'fevicon.png')
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 23:02:24 --> syntax error, unexpected 'true' (T_STRING)
+in APPPATH\Controllers\Form.php on line 30.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Form.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Form')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Form')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Form')
+ 5 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Form', true)
+ 6 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 23:03:20 --> syntax error, unexpected '}'
+in APPPATH\Controllers\Form.php on line 32.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Form.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Form')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Form')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Form')
+ 5 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Form', true)
+ 6 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 23:03:42 --> syntax error, unexpected '=', expecting :: (T_PAAMAYIM_NEKUDOTAYIM)
+in APPPATH\Controllers\Form.php on line 40.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\Form.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Form')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Form')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Form')
+ 5 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Form', true)
+ 6 SYSTEMPATH\CodeIgniter.php(469): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-01 23:04:05 --> Undefined variable: from
+in APPPATH\Controllers\Form.php on line 27.
+ 1 APPPATH\Controllers\Form.php(27): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: from', 'APPPATH\\Controllers\\Form.php', 27, [...])
+ 2 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Form->action_update('subscribe')
+ 3 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Form))
+ 4 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

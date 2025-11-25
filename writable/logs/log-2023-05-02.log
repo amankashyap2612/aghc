@@ -1,0 +1,30 @@
+CRITICAL - 2023-05-02 15:46:46 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-02 15:47:17 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-02 15:47:48 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-02 15:48:19 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-05-02 20:10:32 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 120.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

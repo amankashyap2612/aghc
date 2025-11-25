@@ -1,0 +1,106 @@
+CRITICAL - 2023-03-07 00:03:09 --> syntax error, unexpected '$routes' (T_VARIABLE)
+in APPPATH\Config\Routes.php on line 42.
+ 1 SYSTEMPATH\CodeIgniter.php(430): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 2 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-07 00:03:21 --> mysqli_sql_exception: Table 'aghc.event' doesn't exist in C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php:292
+Stack trace:
+#0 C:\xampp\htdocs\AGHC\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\AGHC\system\Database\BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\AGHC\system\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\AGHC\app\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\AGHC\app\Controllers\Product_detail.php(30): App\Models\CurdModel->get_all('*', 'event', Array, 'id', 'DESC')
+#6 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(927): App\Controllers\Product_detail->index('18')
+#7 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product_detail))
+#8 C:\xampp\htdocs\AGHC\system\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\AGHC\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-03-07 00:03:21 --> Table 'aghc.event' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 292.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *
+FROM `event`
+WHERE `status` = \'A\'
+AND `id` = \'18\'
+ORDER BY `id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `event`
+WHERE `status` = \'A\'
+AND `id` = \'18\'
+ORDER BY `id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `event`
+WHERE `status` = \'A\'
+AND `id` = \'18\'
+ORDER BY `id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `event`
+WHERE `status` = :status:
+AND `id` = :id:
+ORDER BY `id` DESC', [...], false)
+ 5 APPPATH\Models\CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Product_detail.php(30): App\Models\CurdModel->get_all('*', 'event', [...], 'id', 'DESC')
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Product_detail->index('18')
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product_detail))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 00:28:11 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 00:28:21 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 00:28:38 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 00:44:56 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 00:46:15 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 00:46:43 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 01:05:14 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 01:09:16 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 01:43:29 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'images', 'page', '4.jpg')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-07 03:06:47 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 85.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

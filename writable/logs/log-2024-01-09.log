@@ -1,0 +1,199 @@
+CRITICAL - 2024-01-09 00:03:10 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-01-09 00:15:14 --> Error connecting to the database: mysqli_sql_exception: Resource temporarily unavailable in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1916): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(16): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/BaseController.php(79): App\Models\CurdModel->insert()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Resource temporarily unavailable in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1916): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(16): CodeIgniter\Database\BaseBuilder->insert()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/BaseController.php(79): App\Models\CurdModel->insert()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-01-09 00:15:14 --> Unable to connect to the database.
+Main connection [MySQLi]: Resource temporarily unavailable
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1916): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(16): CodeIgniter\Database\BaseBuilder->insert()
+ 4 APPPATH/Controllers/BaseController.php(79): App\Models\CurdModel->insert()
+ 5 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 6 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 00:19:56 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 01:51:10 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 03:05:45 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 03:05:50 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 03:05:50 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 03:05:50 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 03:05:50 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 03:05:50 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 03:40:54 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 06:15:35 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 07:12:48 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 07:44:28 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 11:34:22 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 20:34:55 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-01-09 22:50:16 --> Undefined variable $visitors
+in APPPATH/Views/front/default/footer.php on line 81.
+ 1 APPPATH/Views/front/default/footer.php(81): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Views/front/hospital_list.php(44): include('APPPATH/Views/front/default/footer.php')
+ 3 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/front/hospital_list.php')
+ 4 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 6 APPPATH/Controllers/Hospitals.php(38): view()
+ 7 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Hospitals->view()
+ 8 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

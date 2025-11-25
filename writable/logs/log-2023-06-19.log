@@ -1,0 +1,442 @@
+CRITICAL - 2023-06-19 00:21:59 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 00:30:40 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 00:36:02 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 00:40:02 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 00:41:17 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 00:47:53 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 00:53:34 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 01:18:28 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 02:02:48 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 02:34:44 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 06:20:50 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 08:14:13 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 09:52:52 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-19 10:05:25 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-19 10:05:25 --> 
+CRITICAL - 2023-06-19 11:03:42 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 11:03:42 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 11:03:42 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 11:03:53 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 11:04:06 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 12:01:58 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 12:24:28 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 18:16:24 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-19 18:32:43 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-19 18:32:43 --> 
+CRITICAL - 2023-06-19 18:32:56 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-06-19 18:33:02 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-19 18:33:02 --> 
+ERROR - 2023-06-19 18:36:18 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-19 18:36:18 --> 
+ERROR - 2023-06-19 18:36:22 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-19 18:36:22 --> 
+ERROR - 2023-06-19 18:36:26 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-06-19 18:36:26 --> 
+CRITICAL - 2023-06-19 18:37:54 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 18:52:16 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:06:08 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:13:09 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:18:20 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:21:29 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:26:20 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:31:04 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:31:12 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:49:30 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 19:52:11 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 20:20:47 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 20:48:10 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:05 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:05 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:06 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:07 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:08 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:09 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:09 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:11 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:11 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:12 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:13 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:14 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:08:16 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:34:17 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:34:17 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:34:18 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:34:19 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:34:19 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:34:20 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:34:21 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:44 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:45 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:46 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:46 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:47 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:48 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:48 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:50 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:50 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:53 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:54 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:56 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:57:58 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 21:59:44 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-06-19 22:13:06 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 103.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

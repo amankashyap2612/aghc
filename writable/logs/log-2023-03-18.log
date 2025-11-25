@@ -1,0 +1,1722 @@
+CRITICAL - 2023-03-18 00:25:57 --> Invalid file: admin/logo.php
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/logo.php')
+ 2 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 3 APPPATH\Controllers\Admin.php(186): view('admin/logo', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 5 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:36:21 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 145.
+ 1 APPPATH\Views\admin\logo.php(145): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 145, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:36:38 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 145.
+ 1 APPPATH\Views\admin\logo.php(145): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 145, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:37:34 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 145.
+ 1 APPPATH\Views\admin\logo.php(145): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 145, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:38:10 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 216.
+ 1 APPPATH\Views\admin\logo.php(216): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 216, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:39:12 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 214.
+ 1 APPPATH\Views\admin\logo.php(214): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 214, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:39:13 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 214.
+ 1 APPPATH\Views\admin\logo.php(214): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 214, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:39:13 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 214.
+ 1 APPPATH\Views\admin\logo.php(214): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 214, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:43:29 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 145.
+ 1 APPPATH\Views\admin\logo.php(145): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 145, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(196): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:43:47 --> Undefined variable: images
+in APPPATH\Views\admin\logo.php on line 145.
+ 1 APPPATH\Views\admin\logo.php(145): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: images', 'APPPATH\\Views\\admin\\logo.php', 145, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(197): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:50:18 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:50:21 --> Call to a member function isValid() on null
+in APPPATH\Controllers\Board_Member.php on line 20.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Board_Member->action_update('upload_member_img')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Board_Member))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:51:20 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:52:25 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:52:45 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:55:10 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:57:23 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:58:38 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 00:59:34 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:00:24 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:00:32 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:00:45 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:01:35 --> Undefined variable: board
+in APPPATH\Views\admin\logo.php on line 94.
+ 1 APPPATH\Views\admin\logo.php(94): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: board', 'APPPATH\\Views\\admin\\logo.php', 94, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(197): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:01:41 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:02:01 --> Undefined variable: board
+in APPPATH\Views\admin\logo.php on line 94.
+ 1 APPPATH\Views\admin\logo.php(94): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: board', 'APPPATH\\Views\\admin\\logo.php', 94, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\admin\\logo.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('admin/logo', [], true)
+ 5 APPPATH\Controllers\Admin.php(197): view('admin/logo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Admin->view([...])
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:02:29 --> Call to undefined function App\Controllers\show_404()
+in APPPATH\Controllers\Pages.php on line 141.
+ 1 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...], 'css', 'lib', 'bootstrap.min.css.map')
+ 2 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 3 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:07:51 --> Undefined offset: 40
+in APPPATH\Views\front\default\navbar.php on line 10.
+ 1 APPPATH\Views\front\default\navbar.php(10): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 40', 'APPPATH\\Views\\front\\default\\navbar.php', 10, [...])
+ 2 APPPATH\Views\front\home.php(9): include('APPPATH\\Views\\front\\default\\navbar.php')
+ 3 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\home.php')
+ 4 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/home', [], true)
+ 6 APPPATH\Controllers\Home.php(73): view('front/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:12:02 --> Undefined offset: 40
+in APPPATH\Views\front\default\navbar.php on line 10.
+ 1 APPPATH\Views\front\default\navbar.php(10): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 40', 'APPPATH\\Views\\front\\default\\navbar.php', 10, [...])
+ 2 APPPATH\Views\front\home.php(9): include('APPPATH\\Views\\front\\default\\navbar.php')
+ 3 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\home.php')
+ 4 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/home', [], true)
+ 6 APPPATH\Controllers\Home.php(73): view('front/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:12:23 --> Undefined offset: 40
+in APPPATH\Views\front\default\navbar.php on line 10.
+ 1 APPPATH\Views\front\default\navbar.php(10): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offset: 40', 'APPPATH\\Views\\front\\default\\navbar.php', 10, [...])
+ 2 APPPATH\Views\front\home.php(9): include('APPPATH\\Views\\front\\default\\navbar.php')
+ 3 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\home.php')
+ 4 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/home', [], true)
+ 6 APPPATH\Controllers\Home.php(74): view('front/home', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 01:23:07 --> Undefined variable: logos
+in APPPATH\Views\front\default\navbar.php on line 7.
+ 1 APPPATH\Views\front\default\navbar.php(7): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined variable: logos', 'APPPATH\\Views\\front\\default\\navbar.php', 7, [...])
+ 2 APPPATH\Views\front\service.php(8): include('APPPATH\\Views\\front\\default\\navbar.php')
+ 3 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\front\\service.php')
+ 4 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('front/service', [], true)
+ 6 APPPATH\Controllers\Pages.php(123): view('front/service', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Pages->view([...])
+ 8 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pages))
+ 9 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 03:03:56 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 03:03:56 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 03:47:11 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 03:51:18 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 03:51:24 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 03:56:52 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 03:57:02 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 03:57:10 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 03:57:10 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 03:58:40 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 03:58:40 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:05:20 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:05:20 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:09:24 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:09:24 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:09:26 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:09:26 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:11:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:11:07 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:11:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:11:07 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:14:51 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:14:51 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:15:42 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715.aghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:15:42 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:15:48 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715.aghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:15:48 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:15:49 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715.aghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:15:49 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:16:23 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:16:23 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:16:38 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:16:38 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:16:48 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: NO) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:16:48 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: NO)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:20:46 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbabhc'@'localhost' to database 'u651454715_dbabhc' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' to database '****' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:20:46 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' to database '****'
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:20:50 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbabhc'@'localhost' to database 'u651454715_dbabhc' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' to database '****' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:20:50 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' to database '****'
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:22:02 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbabhc'@'localhost' to database 'u651454715_dbabhc' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' to database '****' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:22:02 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' to database '****'
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:22:03 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbabhc'@'localhost' to database 'u651454715_dbabhc' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' to database '****' in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:22:03 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' to database '****'
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:22:14 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbaghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:22:14 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:22:16 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbaghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:22:16 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:22:46 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbaghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:22:46 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:22:48 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbaghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:22:48 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-03-18 04:24:15 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'u651454715_dbaghc'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:171
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php(171): mysqli->real_connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in /home/u651454715/domains/aghc.in/public_html/system/Database/MySQLi/Connection.php:215
+Stack trace:
+#0 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(382): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/u651454715/domains/aghc.in/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#3 /home/u651454715/domains/aghc.in/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/u651454715/domains/aghc.in/public_html/app/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+#5 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(927): App\Controllers\Home->index()
+#6 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aghc.in/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aghc.in/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-03-18 04:24:15 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH/Database/BaseConnection.php on line 418.
+ 1 SYSTEMPATH/Database/BaseConnection.php(561): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH/Controllers/Home.php(16): App\Models\CurdModel->get_all()
+ 5 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Home->index()
+ 6 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:27:58 --> Call to undefined function App\Controllers\get_menu()
+in APPPATH/Controllers/Pages.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:30:21 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:30:22 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:33:40 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:39:22 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:39:22 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:39:23 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:42:22 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:42:22 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:42:23 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:43:16 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:50:13 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:50:13 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:50:14 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:52:42 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:52:48 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:55:46 --> Call to undefined function App\Controllers\register_ci_instance()
+in APPPATH/Controllers/BaseController.php on line 61.
+ 1 SYSTEMPATH/CodeIgniter.php(890): App\Controllers\BaseController->initController()
+ 2 SYSTEMPATH/CodeIgniter.php(473): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:56:26 --> Call to undefined function App\Controllers\get_menu()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 04:58:36 --> Call to undefined function App\Controllers\get_menu()
+in APPPATH/Controllers/AdminHome.php on line 14.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->index()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:03:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:03:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:07:52 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:11:35 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 38.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:12:27 --> Call to undefined function App\Controllers\web_url()
+in APPPATH/Controllers/AdminHome.php on line 14.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->index()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:13:03 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:13:04 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:14:42 --> Call to undefined function App\Controllers\web_url()
+in APPPATH/Controllers/AdminHome.php on line 14.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->index()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:14:46 --> Call to undefined function App\Controllers\web_url()
+in APPPATH/Controllers/AdminHome.php on line 14.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->index()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:14:58 --> Call to undefined function App\Controllers\web_url()
+in APPPATH/Controllers/AdminHome.php on line 14.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->index()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:15:14 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:15:14 --> Call to undefined function App\Controllers\generate_captcha()
+in APPPATH/Controllers/AdminHome.php on line 37.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\AdminHome->catch_captcha()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:15:15 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:15:46 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:16:08 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:16:21 --> get_instance(): Return value must be of type App\Controllers\BaseController, null returned
+in APPPATH/Helpers/MY_helper.php on line 16.
+ 1 APPPATH/Helpers/MY_helper.php(83): get_instance()
+ 2 APPPATH/Controllers/Admin.php(9): get_menu()
+ 3 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 4 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:17:21 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:24:01 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:24:01 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 05:24:02 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 07:25:54 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 07:50:01 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 08:09:12 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 08:16:48 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:06:18 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:06:24 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:06:32 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:06:43 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:06:46 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:06:49 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:07:08 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:07:14 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:07:27 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:07:35 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:07:42 --> Undefined variable $other_page
+in APPPATH/Controllers/Pages.php on line 110.
+ 1 APPPATH/Controllers/Pages.php(110): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:14:33 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 09:14:33 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:29:30 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:29:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:29:33 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:29:34 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:29:34 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:29:35 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:33:53 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 10:46:52 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 11:00:57 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 11:56:37 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 12:27:36 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 12:35:29 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 14:09:25 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 15:23:40 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 15:23:41 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 15:29:43 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 17:02:04 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 17:03:44 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 17:18:25 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 17:18:28 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:01:43 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:11:45 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:29 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:30 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:30 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:30 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:30 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:30 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:31 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:32 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:32 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 18:24:32 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 20:02:20 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-18 22:17:12 --> Call to undefined function App\Controllers\show_404()
+in APPPATH/Controllers/Pages.php on line 141.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Pages->view()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

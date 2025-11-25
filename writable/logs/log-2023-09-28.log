@@ -1,0 +1,291 @@
+CRITICAL - 2023-09-28 09:49:27 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 09:49:57 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 09:51:57 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 09:57:12 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:08:02 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:08:05 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:08:25 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:08:27 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:08:29 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:08:32 --> Undefined array key 3
+in APPPATH/Views/admin/hospitals.php on line 93.
+ 1 APPPATH/Views/admin/hospitals.php(93): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/admin/hospitals.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Admin.php(258): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Admin->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:29:32 --> Invalid file: crm/client_report.php
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 33.
+ 1 SYSTEMPATH/View/View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 3 APPPATH/Controllers/Crm.php(70): view()
+ 4 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 5 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:34:36 --> Undefined variable $status
+in APPPATH/Views/crm/client_report.php on line 105.
+ 1 APPPATH/Views/crm/client_report.php(105): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/crm/client_report.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Crm.php(70): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 10:38:51 --> Undefined variable $from_date
+in APPPATH/Views/crm/client_report.php on line 105.
+ 1 APPPATH/Views/crm/client_report.php(105): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/crm/client_report.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Crm.php(75): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-28 11:17:20 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ':1:
+ORDER BY `id` ASC' at line 3 in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(57): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-09-28 11:17:20 --> Call to a member function getResult() on bool
+in APPPATH/Models/CurdModel.php on line 52.
+ 1 APPPATH/Controllers/Crm.php(57): App\Models\CurdModel->get_all()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 11:20:38 --> Too few arguments to function App\Models\CurdModel::customquery1(), 1 passed in /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php on line 57 and exactly 2 expected
+in APPPATH/Models/CurdModel.php on line 126.
+ 1 APPPATH/Controllers/Crm.php(57): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 11:20:41 --> Too few arguments to function App\Models\CurdModel::customquery1(), 1 passed in /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php on line 57 and exactly 2 expected
+in APPPATH/Models/CurdModel.php on line 126.
+ 1 APPPATH/Controllers/Crm.php(57): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 11:25:40 --> Too few arguments to function App\Models\CurdModel::customquery1(), 1 passed in /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php on line 57 and exactly 2 expected
+in APPPATH/Models/CurdModel.php on line 126.
+ 1 APPPATH/Controllers/Crm.php(57): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 11:26:39 --> Too few arguments to function App\Models\CurdModel::customquery1(), 1 passed in /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php on line 57 and exactly 2 expected
+in APPPATH/Models/CurdModel.php on line 126.
+ 1 APPPATH/Controllers/Crm.php(57): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 11:26:46 --> Too few arguments to function App\Models\CurdModel::customquery1(), 1 passed in /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php on line 57 and exactly 2 expected
+in APPPATH/Models/CurdModel.php on line 126.
+ 1 APPPATH/Controllers/Crm.php(57): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 12:27:07 --> Undefined variable $countries
+in APPPATH/Views/crm/client_report.php on line 121.
+ 1 APPPATH/Views/crm/client_report.php(121): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/crm/client_report.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Crm.php(91): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 12:27:13 --> Undefined variable $countries
+in APPPATH/Views/crm/client_report.php on line 121.
+ 1 APPPATH/Views/crm/client_report.php(121): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(213): include('APPPATH/Views/crm/client_report.php')
+ 3 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1134): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/Crm.php(91): view()
+ 6 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 7 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-28 15:07:58 --> mysqli_sql_exception: Unknown column 'f_name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/CrmClient.php(907): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-09-28 15:07:58 --> Call to a member function getResult() on bool
+in APPPATH/Models/CurdModel.php on line 52.
+ 1 APPPATH/Controllers/CrmClient.php(907): App\Models\CurdModel->get_all()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 15:11:56 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify()
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\Filters\Filters->run()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 15:14:27 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify()
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\Filters\Filters->run()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 15:28:13 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify()
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\Filters\Filters->run()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 15:30:54 --> Cannot use [] for reading
+in APPPATH/Controllers/CrmClient.php on line 911.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 15:31:16 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify()
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\Filters\Filters->run()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 15:51:31 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 22:13:17 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Event_Pages.php on line 16.
+ 1 APPPATH/Controllers/Event_Pages.php(16): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Event_pages->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

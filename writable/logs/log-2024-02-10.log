@@ -1,0 +1,288 @@
+ERROR - 2024-02-10 09:35:59 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-02-10 09:35:59 --> Call to a member function getResult() on bool
+in APPPATH/Models/CurdModel.php on line 52.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:36:44 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-02-10 09:36:44 --> Call to a member function getResult() on bool
+in APPPATH/Models/CurdModel.php on line 52.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:38:01 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-02-10 09:38:01 --> Call to a member function getResult() on bool
+in APPPATH/Models/CurdModel.php on line 52.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:38:03 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-02-10 09:38:03 --> Call to a member function getResult() on bool
+in APPPATH/Models/CurdModel.php on line 52.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:38:06 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseBuilder.php(1585): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(51): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-02-10 09:38:06 --> Call to a member function getResult() on bool
+in APPPATH/Models/CurdModel.php on line 52.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->get_all()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:39:55 --> mysqli_sql_exception: Unknown column 'O' in 'where clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(102): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-10 09:39:55 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 106.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:40:21 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(102): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-10 09:40:21 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 106.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:40:22 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(102): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-10 09:40:22 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 106.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-02-10 09:40:24 --> mysqli_sql_exception: Unknown column 'name' in 'order clause' in /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(666): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/u651454715/domains/aadyaglobal.com/public_html/system/Database/BaseConnection.php(593): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/u651454715/domains/aadyaglobal.com/public_html/app/Models/CurdModel.php(102): CodeIgniter\Database\BaseConnection->query()
+#4 /home/u651454715/domains/aadyaglobal.com/public_html/app/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+#5 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(927): App\Controllers\Crm->view()
+#6 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+#7 /home/u651454715/domains/aadyaglobal.com/public_html/system/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/u651454715/domains/aadyaglobal.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-02-10 09:40:24 --> Call to undefined method CodeIgniter\Database\MySQLi\Connection::_error_message()
+in APPPATH/Models/CurdModel.php on line 106.
+ 1 APPPATH/Controllers/Crm.php(19): App\Models\CurdModel->customquery1()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Crm->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 11:59:55 --> Undefined property: stdClass::$upload_by
+in APPPATH/Controllers/CrmClient.php on line 156.
+ 1 APPPATH/Controllers/CrmClient.php(156): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 12:00:11 --> Undefined property: stdClass::$upload_by
+in APPPATH/Controllers/CrmClient.php on line 156.
+ 1 APPPATH/Controllers/CrmClient.php(156): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 12:01:19 --> Undefined property: stdClass::$upload_by
+in APPPATH/Controllers/CrmClient.php on line 156.
+ 1 APPPATH/Controllers/CrmClient.php(156): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:04:27 --> Undefined variable $client_name
+in APPPATH/Controllers/CrmClient.php on line 693.
+ 1 APPPATH/Controllers/CrmClient.php(693): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:05:38 --> Undefined variable $client_name
+in APPPATH/Controllers/CrmClient.php on line 693.
+ 1 APPPATH/Controllers/CrmClient.php(693): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:06:41 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:06:53 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:06:53 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:06:53 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:07:06 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:07:06 --> Attempt to read property "id" on null
+in APPPATH/Controllers/Specialties.php on line 19.
+ 1 APPPATH/Controllers/Specialties.php(19): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\Specialties->view()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:09:31 --> Undefined variable $client_name
+in APPPATH/Controllers/CrmClient.php on line 693.
+ 1 APPPATH/Controllers/CrmClient.php(693): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:13:27 --> Undefined array key "c_id"
+in APPPATH/Controllers/CrmClient.php on line 686.
+ 1 APPPATH/Controllers/CrmClient.php(686): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:28:10 --> Attempt to assign property "type" on null
+in APPPATH/Controllers/CrmClient.php on line 74.
+ 1 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 2 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:28:14 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify()
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+ 4 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\Filters\Filters->run()
+ 5 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2024-02-10 17:44:38 --> Undefined variable $client_name
+in APPPATH/Controllers/CrmClient.php on line 693.
+ 1 APPPATH/Controllers/CrmClient.php(693): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(927): App\Controllers\CrmClient->action_update()
+ 3 SYSTEMPATH/CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest()
+ 5 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
